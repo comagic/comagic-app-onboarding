@@ -192,6 +192,14 @@
             "filePath": "/melody/README.md"
         },
         {
+            "pattern": "/common/deviation-rule/create",
+            "filePath": "/deviation-rule/README.md"
+        },
+        {
+            "pattern": "/common/deviation-rule/:id",
+            "filePath": "/deviation-rule/README.md"
+        },
+        {
             "pattern": "/common/ns/user-notification/create",
             "filePath": "/notifications/README.md"
         },
