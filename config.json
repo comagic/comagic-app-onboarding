@@ -192,6 +192,14 @@
             "filePath": "/melody/README.md"
         },
         {
+            "pattern": "/common/ns/user-notification/create",
+            "filePath": "/notifications/README.md"
+        },
+        {
+            "pattern": "/common/ns/user-notification/:id",
+            "filePath": "/notifications/README.md"
+        },
+        {
             "pattern": "/pbx/record-settings",
             "filePath": "/recording_conversations/README.md"
         },
