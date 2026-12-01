@@ -188,6 +188,18 @@
             "filePath": "/lists_numbers/README.md"
         },
         {
+            "pattern": "/pbx/scenarios",
+            "filePath": "/incoming_call_scripts/README.md"
+        },
+        {
+            "pattern": "/pbx/scenarios/create",
+            "filePath": "/incoming_call_scripts/README.md"
+        },
+        {
+            "pattern": "/pbx/scenarios/:id",
+            "filePath": "/incoming_call_scripts/README.md"
+        },
+        {
             "pattern": "/pbx/melodies",
             "filePath": "/melody/README.md"
         },
