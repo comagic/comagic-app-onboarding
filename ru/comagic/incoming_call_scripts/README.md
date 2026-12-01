@@ -17,7 +17,7 @@
 <br>
 <br>
 
-<Alert type="info">Если нужно настроить простую переадресацию при звонке, это удобно сделать без сценария, в разделе <a href="/virtual-phones">Номера виртуальной АТС</a></Alert>
+<Alert type="info">Если нужно настроить простую переадресацию при звонке, это удобно сделать без сценария, в разделе <a href="/pbx/virtual-phones">Номера виртуальной АТС</a></Alert>
 
 <br>
 <br>
@@ -32,15 +32,13 @@
 <br>
 <br>
 
-При включенной опции ВАТС Pro доступны все операции, сгруппированные по вкладкам: Переадресация, Инструменты и Распределение.
+При включенной опции ВАТС Pro доступны все операции, сгруппированные по вкладкам:
 
 <br>
 
-<button b_to="/incoming_call_scripts/forwarding.md" b_type="ghost" b_theme="primary">Переадресация</button>
-<br>
-<button b_to="/incoming_call_scripts/tools.md" b_type="ghost" b_theme="primary">Инструменты</button>
-<br>
-<button b_to="/incoming_call_scripts/distribution.md" b_type="ghost" b_theme="primary">Распределение</button>
+- <button b_to="/incoming_call_scripts/forwarding.md" b_type="ghost" b_theme="primary">Переадресация</button>
+- <button b_to="/incoming_call_scripts/tools.md" b_type="ghost" b_theme="primary">Инструменты</button>
+- <button b_to="/incoming_call_scripts/distribution.md" b_type="ghost" b_theme="primary">Распределение</button>
 
 <br>
 <br>
