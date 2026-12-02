@@ -248,6 +248,10 @@
             "filePath": "/segments/README.md"
         },
         {
+            "pattern": "/common/segment",
+            "filePath": "/segments/README.md"
+        },
+        {
             "pattern": "/pbx/coach/create",
             "filePath": "/trainer/README.md"
         },
