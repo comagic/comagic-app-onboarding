@@ -88,6 +88,10 @@
             "filePath": "/blacklist/README.md"
         },
         {
+            "pattern": "/account/ip-restrictions",
+            "filePath": "/IP_restriction/README.md"
+        },
+        {
             "pattern": "/b/account/call-labels",
             "filePath": "/call-labels/README.md"
         },
