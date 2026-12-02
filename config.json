@@ -84,6 +84,10 @@
             "filePath": "/call-tracking/crm-sources/main.md"
         },
         {
+            "pattern": "/pbx/callblocking/black-list",
+            "filePath": "/blacklist/README.md"
+        },
+        {
             "pattern": "/b/account/call-labels",
             "filePath": "/call-labels/README.md"
         },
