@@ -112,6 +112,10 @@
             "filePath": "/notification_settings/README.md"
         },
         {
+            "pattern": "/b/account/payment",
+            "filePath": "/payment/README.md"
+        },
+        {
             "pattern": "/account/roles",
             "filePath": "/roles/README.md"
         },
