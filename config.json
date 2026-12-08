@@ -140,6 +140,10 @@
             "filePath": "/tags/README.md"
         },
         {
+            "pattern": "/account/account-history",
+            "filePath": "/account-history/README.md"
+        },
+        {
             "pattern": "/pbx/sms-apologies/create",
             "filePath": "/SMS_apology/README.md"
         },
