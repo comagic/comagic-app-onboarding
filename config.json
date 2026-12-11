@@ -120,6 +120,10 @@
             "filePath": "/payment/README.md"
         },
         {
+            "pattern": "/account/profile",
+            "filePath": "/profile/README.md"
+        },
+        {
             "pattern": "/account/roles",
             "filePath": "/roles/README.md"
         },
