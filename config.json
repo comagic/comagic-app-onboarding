@@ -112,10 +112,6 @@
             "filePath": "/notification_settings/README.md"
         },
         {
-            "pattern": "/b/account/basic-information",
-            "filePath": "/basic_information/README.md"
-        },
-        {
             "pattern": "/account/budget",
             "filePath": "/budget/README.md"
         },
