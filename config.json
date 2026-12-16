@@ -112,18 +112,6 @@
             "filePath": "/notification_settings/README.md"
         },
         {
-            "pattern": "/b/account/basic-information?tab=account",
-            "filePath": "/basic_information/README.md"
-        },
-        {
-            "pattern": "/b/account/basic-information?tab=contract",
-            "filePath": "/basic_information/README.md"
-        },
-        {
-            "pattern": "/b/account/basic-information?tab=requisites",
-            "filePath": "/basic_information/README.md"
-        },
-        {
             "pattern": "/account/budget",
             "filePath": "/budget/README.md"
         },
