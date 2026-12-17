@@ -289,7 +289,7 @@
         },
         {
             "pattern": "/b/account/virtual-phones",
-            "filePath": "numbers_management/README.md"
+            "filePath": "/numbers_management/README.md"
         },
         {
             "pattern": "/b/account/responsible-user",
