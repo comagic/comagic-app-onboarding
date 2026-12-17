@@ -112,6 +112,14 @@
             "filePath": "/notification_settings/README.md"
         },
         {
+            "pattern": "/support/ticket/create",
+            "filePath": "/support/README.md"
+        },
+        {
+            "pattern": "/support/ticket",
+            "filePath": "/support/README.md"
+        },
+        {
             "pattern": "/account/budget",
             "filePath": "/budget/README.md"
         },
