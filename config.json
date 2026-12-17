@@ -288,6 +288,10 @@
             "filePath": "/numbers_pbx/numbers_pbx_list/README.md"
         },
         {
+            "pattern": "/b/account/virtual-phones",
+            "filePath": "numbers_management/README.md"
+        },
+        {
             "pattern": "/b/account/responsible-user",
             "filePath": "/end_users/README.md"
         },
