@@ -116,6 +116,10 @@
             "filePath": "/support/README.md"
         },
         {
+            "pattern": "/b/account/invoice",
+            "filePath": "/invoice/README.md"
+        },
+        {
             "pattern": "/support/ticket",
             "filePath": "/support/README.md"
         },
